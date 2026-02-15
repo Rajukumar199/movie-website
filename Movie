@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MovieHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎬 MovieHub</h1>
+  <input type="text" placeholder="Search movies...">
+</header>
+
+<section class="movies">
+  <div class="movie-card">
+    <img src="images/movie1.jpg">
+    <h3>Movie Name</h3>
+    <a href="movie.html">Watch Trailer</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 MovieHub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.movie-card {
+  width: 200px;
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+console.log("MovieHub Loaded");
+
